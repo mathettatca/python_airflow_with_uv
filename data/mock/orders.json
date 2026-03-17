@@ -1,0 +1,62 @@
+[
+  {
+    "order_id": "ORD002",
+    "user_id": "U2",
+    "amount": 230000,
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD003",
+    "user_id": "U3",
+    "amount": 98000,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD004",
+    "user_id": "U1",
+    "amount": 450000,
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD005",
+    "user_id": "U4",
+    "amount": 120000,
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD006",
+    "user_id": "U2",
+    "amount": 310000,
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD007",
+    "user_id": "U5",
+    "amount": 76000,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD008",
+    "user_id": "U3",
+    "amount": 520000,
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD009",
+    "user_id": "U6",
+    "amount": 185000,
+    "status": "completed"
+  },
+  {
+    "order_id": "ORD010",
+    "user_id": "U1",
+    "amount": 99000,
+    "status": "cancelled"
+  },
+  {
+    "order_id": "ORD011",
+    "user_id": "U4",
+    "amount": 275000,
+    "status": "completed"
+  }
+]

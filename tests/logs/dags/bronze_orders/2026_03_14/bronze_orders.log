@@ -1,0 +1,10 @@
+2026-03-14 12:17:44,319 - bronze_orders - INFO - Bắt đầu kiểm tra Import Errors trong DagBag...
+2026-03-14 12:17:44,345 - bronze_orders - INFO - Không có lỗi Import nào.
+2026-03-14 12:17:44,346 - bronze_orders - INFO - Kiểm tra sự tồn tại của DAG: bronze_orders
+2026-03-14 12:17:44,348 - bronze_orders - INFO - DAG 'bronze_orders' tồn tại.
+2026-03-14 12:17:44,349 - bronze_orders - INFO - Kiểm tra danh sách tasks của DAG: bronze_orders
+2026-03-14 12:17:44,468 - bronze_orders - INFO - Tasks hiện có trong DAG: ['validate_source', 'extract', 'ingest_raw', 'log_completion']
+2026-03-14 12:17:44,468 - bronze_orders - INFO - Task 'validate_source': OK
+2026-03-14 12:17:44,468 - bronze_orders - INFO - Task 'extract': OK
+2026-03-14 12:17:44,468 - bronze_orders - INFO - Task 'ingest_raw': OK
+2026-03-14 12:17:44,468 - bronze_orders - INFO - Task 'log_completion': OK
